@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 380" font-family="Consolas, Monaco, monospace" font-size="12">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#939CC6"/></marker>
+  </defs>
+  <rect width="900" height="380" rx="10" fill="#1a1b26"/>
+  <g fill="#303447">
+    <rect x="30" y="30" width="180" height="120" rx="8" stroke="#7DCFFF"/>
+    <rect x="250" y="30" width="180" height="120" rx="8" stroke="#7DCFFF"/>
+    <rect x="470" y="30" width="180" height="120" rx="8" stroke="#BB9AF7"/>
+    <rect x="690" y="30" width="180" height="120" rx="8" stroke="#BB9AF7"/>
+    <rect x="690" y="220" width="180" height="120" rx="8" stroke="#9ECE6A"/>
+    <rect x="470" y="220" width="180" height="120" rx="8" stroke="#9ECE6A"/>
+    <rect x="30" y="220" width="400" height="120" rx="8" stroke="#F7768E"/>
+  </g>
+  <g font-weight="bold">
+    <text x="44" y="56" fill="#7DCFFF">1 Notice</text>
+    <text x="264" y="56" fill="#7DCFFF">2 Read metadata</text>
+    <text x="484" y="56" fill="#BB9AF7">3 Show</text>
+    <text x="704" y="56" fill="#BB9AF7">4 Batch</text>
+    <text x="704" y="246" fill="#9ECE6A">5 Study</text>
+    <text x="484" y="246" fill="#9ECE6A">6 Grow</text>
+    <text x="44" y="246" fill="#F7768E">What reaches the disk</text>
+  </g>
+  <g fill="#C0CAF5" font-size="11.5">
+    <text x="44" y="82">FSEvents fires, then</text>
+    <text x="44" y="102">compare the folder</text>
+    <text x="44" y="122">with the last look</text>
+    <text x="264" y="82">kind, size, dates</text>
+    <text x="264" y="102">name checked once,</text>
+    <text x="264" y="122">kept only as a hash</text>
+    <text x="484" y="82">the file falls and</text>
+    <text x="484" y="102">a villager carries</text>
+    <text x="484" y="122">it to a building</text>
+    <text x="704" y="82">2 s of quiet, or</text>
+    <text x="704" y="102">30 s at most, make</text>
+    <text x="704" y="122">one tidy-up</text>
+    <text x="704" y="272">10 min to 2 hours</text>
+    <text x="704" y="292">by the real clock,</text>
+    <text x="704" y="312">even while quit</text>
+    <text x="484" y="272">points, levels,</text>
+    <text x="484" y="292">and any relic, all</text>
+    <text x="484" y="312">applied at once</text>
+    <text x="44" y="272">start time, file counts, relic ids, points</text>
+    <text x="44" y="297" fill="#939CC6">never: names, sizes, dates, or hashes</text>
+    <text x="44" y="317" fill="#939CC6">of the files that were thrown away</text>
+  </g>
+  <g stroke="#939CC6" stroke-width="1.6" fill="none" marker-end="url(#a)">
+    <path d="M210 90 H250"/><path d="M430 90 H470"/><path d="M650 90 H690"/>
+    <path d="M780 150 V220"/><path d="M690 280 H650"/>
+    <path d="M470 280 H430" stroke-dasharray="4 4"/>
+  </g>
+</svg>
